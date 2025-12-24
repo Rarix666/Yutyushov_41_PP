@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/Sender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Отправитель"
+        android:textSize="18sp"
+        android:textStyle="bold">
+
+    </TextView>
+
+    <TextView
+        android:id="@+id/MessageTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Дата и время прихода сообщения"
+        android:textSize="18sp"
+        android:textStyle="bold">
+
+    </TextView>
+
+</LinearLayout>
